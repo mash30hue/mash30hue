@@ -2,7 +2,7 @@
 
 Independent quantitative researcher: Monte Carlo methods, rough volatility, market microstructure
 
-ORCID: [0009-0002-2174-2161](https://orcid.org/0009-0002-2174-2161)
+ORCID: [0009-0002-2174-2161](https://orcid.org/0009-0002-2174-2161) · [Google Scholar](https://scholar.google.com/citations?user=M4ZETjMAAAAJ)
 
 ## Projects
 
