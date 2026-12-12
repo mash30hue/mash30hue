@@ -4,6 +4,8 @@ Independent quantitative researcher: Monte Carlo methods, rough volatility, mark
 
 ## Projects
 
+- **Makvia Capital** ([makviacapital.com](https://makviacapital.com/)): founder; quantitative trading built on derivatives-pricing research.
+
 - **roughcv** ([GitHub](https://github.com/mash30hue/roughcv) | [Playground](https://roughcv.onrender.com)): Open-source Python library (Apache-2.0) and hosted API providing unbiased Monte Carlo variance reduction using pilot samples frozen prior to estimation across rough volatility, Heston, American options, Hawkes processes, fractional Brownian motion, and SDEs.
 
 ## Research
