@@ -2,6 +2,8 @@
 
 Independent quantitative researcher: Monte Carlo methods, rough volatility, market microstructure
 
+ORCID: [0009-0002-2174-2161](https://orcid.org/0009-0002-2174-2161)
+
 ## Projects
 
 - **Makvia Capital** ([makviacapital.com](https://makviacapital.com/)): founder; quantitative trading built on derivatives-pricing research.
