@@ -1,16 +1,14 @@
-## Hi there 👋
+# Maheep Sharma
 
-<!--
-**mash30hue/mash30hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent quantitative researcher: Monte Carlo methods, rough volatility, market microstructure
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **roughcv** ([GitHub](https://github.com/mash30hue/roughcv) | [Playground](https://roughcv.onrender.com)): Open-source Python library (Apache-2.0) and hosted API providing unbiased Monte Carlo variance reduction using pilot samples frozen prior to estimation across rough volatility, Heston, American options, Hawkes processes, fractional Brownian motion, and SDEs.
+
+## Research
+
+- Signature Control Variates under Rough Volatility: Sharp Rates, a Roughness Penalty, and How to Remove It
+- Neural Spectral Dimension
+- Spectral variance reduction under Heston
+- Hawkes processes for limit-order-book dynamics
